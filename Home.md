@@ -25,14 +25,11 @@ If any data in any of the previous blocks are changed, its hash changes and so d
 
 ![image](https://github.com/Redfox-Secuirty/Blockchain-101/assets/173128884/df1f84b1-d7de-4c3e-8e8d-52dd6831be79)
 
-![image](https://github.com/Redfox-Secuirty/Blockchain-101/assets/173128884/490f8f63-e91b-4ab3-ad3d-84e31bf9918f)
-
 **Coinbase Transactions:** As mentioned above, blocks are linked together using the hash of the previous block to provide immutability, but what happens to the first block? When the first block is mined, how are the transactions verified and validated? Since there are no previous blocks, how can we be sure that the initial transactions are legit? Does the person doing the first transaction really have the amount specified in the transaction? Coinbase addresses all these questions.
 
 Coinbase adds another block before the first block, which contains no transaction ledger. Instead, it creates a certain number of new tokens and gives them to someone on the blockchain to start the transactions. Since the transaction creates new tokens, there is no need for validation. Although the underlying mechanism of token distribution is much more complex than this, this is the gist of it. The Coinbase transaction is also the first transaction when a new block is created; a certain number of tokens are distributed to further the transactions. An example of a Coinbase transaction can be found [here](https://blockstream.info/tx/8143b3b341f665b22adcb8489158356c03f7c93cf4e4fa673d8518fa0fed95e4).
 
 ![image](https://github.com/Redfox-Secuirty/Blockchain-101/assets/173128884/5eac4906-432f-4e8d-9eeb-08240a4147c4)
-![image](https://github.com/Redfox-Secuirty/Blockchain-101/assets/173128884/b6298d88-e2da-4480-8bff-7ecb47daff93)
 
 ## **Token Distribution**
 
